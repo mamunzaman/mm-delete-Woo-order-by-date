@@ -1,0 +1,245 @@
+# Copyright (C) 2024 Mamunuzzaman
+# This file is distributed under the same license as the MM Delete WooCommerce Orders by Date package.
+msgid ""
+msgstr ""
+"Project-Id-Version: MM Delete WooCommerce Orders by Date 1.0.0\n"
+"Report-Msgid-Bugs-To: https://miraculix-lab.de\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: mm-delete-Woo-order-by-date.php:89
+msgid "Delete Orders by Date"
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:89
+msgid "Delete Orders by Date"
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:108
+msgid "Are you sure you want to delete the selected orders? This action cannot be undone."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:109
+msgid "Please select at least one order to delete."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:110
+msgid "Deleting orders..."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:111
+msgid "Orders deleted successfully!"
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:112
+msgid "An error occurred while deleting orders."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:125
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:140
+msgid "No orders selected for deletion."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:155
+msgid "Failed to delete order #%d: %s"
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:160
+msgid "%d orders deleted successfully."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:165
+msgid "%d orders deleted, but some errors occurred."
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:220
+msgid "Checkout"
+msgstr ""
+
+#: mm-delete-Woo-order-by-date.php:235
+msgid "MM Delete WooCommerce Orders by Date requires WooCommerce to be installed and activated."
+msgstr ""
+
+#: includes/admin-page.php:15
+msgid "All Statuses"
+msgstr ""
+
+#: includes/admin-page.php:25
+msgid "All Payment Methods"
+msgstr ""
+
+#: includes/admin-page.php:32
+msgid "All Sales Channels"
+msgstr ""
+
+#: includes/admin-page.php:33
+msgid "Checkout"
+msgstr ""
+
+#: includes/admin-page.php:34
+msgid "REST API"
+msgstr ""
+
+#: includes/admin-page.php:35
+msgid "Admin"
+msgstr ""
+
+#: includes/admin-page.php:36
+msgid "Import"
+msgstr ""
+
+#: includes/admin-page.php:42
+msgid "Important:"
+msgstr ""
+
+#: includes/admin-page.php:43
+msgid "This tool allows you to delete WooCommerce orders based on date range and other filters. Deleted orders cannot be recovered. Use with caution."
+msgstr ""
+
+#: includes/admin-page.php:48
+msgid "Search Orders"
+msgstr ""
+
+#: includes/admin-page.php:51
+msgid "From Date:"
+msgstr ""
+
+#: includes/admin-page.php:52
+msgid "Select start date"
+msgstr ""
+
+#: includes/admin-page.php:56
+msgid "To Date:"
+msgstr ""
+
+#: includes/admin-page.php:57
+msgid "Select end date"
+msgstr ""
+
+#: includes/admin-page.php:61
+msgid "Order Type:"
+msgstr ""
+
+#: includes/admin-page.php:68
+msgid "Sales Channel:"
+msgstr ""
+
+#: includes/admin-page.php:75
+msgid "Order Status:"
+msgstr ""
+
+#: includes/admin-page.php:82
+msgid "Search Orders"
+msgstr ""
+
+#: includes/admin-page.php:85
+msgid "Clear Filters"
+msgstr ""
+
+#: includes/admin-page.php:92
+msgid "Search Results"
+msgstr ""
+
+#: includes/admin-page.php:95
+msgid "Delete Selected Orders"
+msgstr ""
+
+#: includes/admin-page.php:98
+msgid "Select All"
+msgstr ""
+
+#: includes/admin-page.php:101
+msgid "Deselect All"
+msgstr ""
+
+#: includes/admin-page.php:113
+msgid "Loading orders..."
+msgstr ""
+
+#: includes/admin-page.php:120
+msgid "Order"
+msgstr ""
+
+#: includes/admin-page.php:123
+msgid "Date"
+msgstr ""
+
+#: includes/admin-page.php:126
+msgid "Status"
+msgstr ""
+
+#: includes/admin-page.php:129
+msgid "Total"
+msgstr ""
+
+#: includes/admin-page.php:132
+msgid "Customer"
+msgstr ""
+
+#: includes/admin-page.php:135
+msgid "Email"
+msgstr ""
+
+#: includes/admin-page.php:138
+msgid "Payment Method"
+msgstr ""
+
+#: includes/admin-page.php:141
+msgid "Sales Channel"
+msgstr ""
+
+#: includes/admin-page.php:155
+msgid "No orders found matching your criteria."
+msgstr ""
+
+#: includes/admin-page.php:160
+msgid "Confirm Order Deletion"
+msgstr ""
+
+#: includes/admin-page.php:163
+msgid "Are you sure you want to delete the selected orders? This action cannot be undone."
+msgstr ""
+
+#: includes/admin-page.php:164
+msgid "Selected Orders:"
+msgstr ""
+
+#: includes/admin-page.php:169
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin-page.php:172
+msgid "Delete Orders"
+msgstr ""
+
+#: assets/js/admin.js:108
+msgid "Failed to load orders: "
+msgstr ""
+
+#: assets/js/admin.js:113
+msgid "AJAX error: "
+msgstr ""
+
+#: assets/js/admin.js:200
+msgid "Page "
+msgstr ""
+
+#: assets/js/admin.js:201
+msgid " of "
+msgstr ""
+
+#: assets/js/admin.js:250
+msgid "Failed to delete orders"
+msgstr ""
+
+#: assets/js/admin.js:260
+msgid "AJAX error: "
+msgstr ""

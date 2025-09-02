@@ -1,0 +1,732 @@
+/**
+ * Admin CSS for MM Delete WooCommerce Orders by Date
+ *
+ * @package MM_Delete_Woo_Order_By_Date
+ */
+
+/* Search Form Styles */
+.mm-search-form-container {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.mm-search-form-container h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #23282d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mm-search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mm-form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mm-form-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.mm-form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #23282d;
+}
+
+.mm-form-group input,
+.mm-form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #8c8f94;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.mm-form-group small {
+  display: block;
+  margin-top: 4px;
+  color: #8c8f94;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* Total Orders Display */
+.mm-total-orders-display {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.mm-total-orders-display h3 {
+  margin: 0 0 10px 0;
+  color: #23282d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mm-total-orders-display .description {
+  margin: 0;
+  color: #666;
+  font-style: italic;
+  font-size: 13px;
+}
+
+/* Per-page warning styling */
+#per-page-warning {
+  margin-top: 10px !important;
+  padding: 10px 15px !important;
+  border-left: 4px solid #ffb900 !important;
+  background-color: #fff8e5 !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 100 !important;
+}
+
+#per-page-warning p {
+  margin: 0 !important;
+  color: #856404 !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+
+#per-page-warning strong {
+  color: #856404 !important;
+}
+
+/* Ensure warning is always visible when it should be */
+#per-page-warning[data-visible="true"] {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.mm-form-group input:focus,
+.mm-form-group select:focus {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+  outline: 2px solid transparent;
+}
+
+.mm-datepicker {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>');
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 16px;
+  padding-right: 32px;
+}
+
+.mm-form-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.mm-form-actions .button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Results Container Styles */
+.mm-results-container {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  margin: 20px 0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.mm-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ccd0d4;
+  background: #f9f9f9;
+}
+
+.mm-results-header h2 {
+  margin: 0;
+  color: #23282d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mm-results-actions {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.mm-action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.mm-results-actions .button {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.mm-results-info {
+  padding: 15px 20px;
+  background: #f0f6fc;
+  border-bottom: 1px solid #ccd0d4;
+  font-size: 14px;
+  color: #50575e;
+}
+
+.mm-results-info span {
+  margin-right: 20px;
+}
+
+/* Loading Styles */
+.mm-loading {
+  padding: 40px;
+  text-align: center;
+  color: #50575e;
+  font-size: 16px;
+}
+
+.mm-loading .spinner {
+  float: none;
+  margin: 0 10px 0 0;
+}
+
+/* Table Styles */
+#mm-orders-table-container {
+  overflow-x: auto;
+}
+
+#mm-orders-table {
+  border: none;
+  margin: 0;
+}
+
+#mm-orders-table th {
+  background: #f6f7f7;
+  border-bottom: 1px solid #ccd0d4;
+  font-weight: 600;
+  color: #23282d;
+  padding: 12px 8px;
+}
+
+/* Sortable column headers */
+#mm-orders-table th.sortable {
+  cursor: pointer;
+}
+
+#mm-orders-table th.sortable a {
+  color: #23282d;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+#mm-orders-table th.sortable a:hover {
+  color: #2271b1;
+}
+
+#mm-orders-table th.sortable.sorted a {
+  color: #2271b1;
+}
+
+.sorting-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 4px;
+  margin-left: 5px;
+  position: relative;
+}
+
+.sorting-indicator::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+}
+
+#mm-orders-table th.sortable.sorted.asc .sorting-indicator::before {
+  border-bottom: 4px solid #2271b1;
+}
+
+#mm-orders-table th.sortable.sorted.desc .sorting-indicator::before {
+  border-top: 4px solid #2271b1;
+}
+
+#mm-orders-table td {
+  padding: 12px 8px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0f0f1;
+}
+
+#mm-orders-table .check-column {
+  width: 30px;
+  text-align: center;
+}
+
+#mm-orders-table .column-order-number {
+  width: 100px;
+}
+
+#mm-orders-table .column-date {
+  width: 140px;
+}
+
+#mm-orders-table .column-status {
+  width: 100px;
+}
+
+#mm-orders-table .column-total {
+  width: 100px;
+}
+
+#mm-orders-table .column-customer {
+  width: 150px;
+}
+
+#mm-orders-table .column-email {
+  width: 200px;
+}
+
+#mm-orders-table .column-sales-channel {
+  width: 120px;
+}
+
+/* Order Status Styles */
+.mm-order-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mm-status-completed {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.mm-status-processing {
+  background: #cff4fc;
+  color: #055160;
+}
+
+.mm-status-on-hold {
+  background: #fff3cd;
+  color: #664d03;
+}
+
+.mm-status-pending {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.mm-status-failed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.mm-status-cancelled {
+  background: #e2e3e5;
+  color: #41464b;
+}
+
+.mm-status-refunded {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Pagination Styles */
+.mm-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-top: 1px solid #ccd0d4;
+  background: #f9f9f9;
+}
+
+.mm-pagination-info {
+  font-size: 14px;
+  color: #50575e;
+}
+
+.mm-pagination-links {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.mm-pagination-links a,
+.mm-pagination-links span {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #ccd0d4;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: all 0.15s ease-in-out;
+}
+
+.mm-pagination-links a {
+  color: #2271b1;
+  background: #fff;
+}
+
+.mm-pagination-links a:hover {
+  background: #f0f6fc;
+  border-color: #2271b1;
+}
+
+.mm-pagination-links .mm-current-page {
+  background: #2271b1;
+  color: #fff;
+  border-color: #2271b1;
+  font-weight: 600;
+}
+
+.mm-pagination-links .mm-ellipsis {
+  border: none;
+  padding: 6px 5px;
+  color: #50575e;
+}
+
+/* No Results Styles */
+.mm-no-results {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 40px;
+  margin: 20px 0;
+  text-align: center;
+  color: #50575e;
+  font-size: 16px;
+}
+
+/* Modal Styles */
+.mm-modal {
+  position: fixed;
+  z-index: 100000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Processing Modal Styles */
+.mm-processing-content {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.mm-processing-content .spinner {
+  float: none;
+  margin: 0 auto 20px auto;
+  display: block;
+}
+
+.mm-processing-content p {
+  margin: 0;
+  font-size: 16px;
+  color: #50575e;
+}
+
+/* Completion Modal Styles */
+.mm-completion-content {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.mm-completion-icon {
+  font-size: 48px;
+  color: #46b450;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.mm-completion-content p {
+  margin: 0;
+  font-size: 16px;
+  color: #50575e;
+}
+
+.mm-modal-content {
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.mm-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ccd0d4;
+  background: #f9f9f9;
+}
+
+.mm-modal-header h3 {
+  margin: 0;
+  color: #23282d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mm-modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.15s ease-in-out;
+}
+
+.mm-modal-close:hover {
+  background: #e5e5e5;
+  color: #333;
+}
+
+.mm-modal-close:focus {
+  outline: 2px solid #0073aa;
+  outline-offset: 2px;
+}
+
+.mm-modal-body {
+  padding: 20px;
+  color: #50575e;
+  line-height: 1.6;
+}
+
+.mm-modal-body p {
+  margin: 0 0 15px 0;
+}
+
+.mm-modal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.mm-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 20px;
+  border-top: 1px solid #ccd0d4;
+  background: #f9f9f9;
+}
+
+.mm-modal-footer .button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 782px) {
+  .mm-form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .mm-form-group {
+    min-width: auto;
+  }
+
+  .mm-results-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .mm-results-actions {
+    width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .mm-pagination {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .mm-pagination-links {
+    flex-wrap: wrap;
+  }
+
+  #mm-orders-table {
+    font-size: 13px;
+  }
+
+  #mm-orders-table th,
+  #mm-orders-table td {
+    padding: 8px 6px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mm-search-form-container,
+  .mm-results-container {
+    margin: 15px 0;
+    padding: 15px;
+  }
+
+  .mm-results-header,
+  .mm-results-info,
+  .mm-pagination {
+    padding: 15px;
+  }
+
+  .mm-modal-content {
+    width: 95%;
+    margin: 20px;
+  }
+
+  .mm-modal-header,
+  .mm-modal-body,
+  .mm-modal-footer {
+    padding: 15px;
+  }
+}
+
+/* WordPress Admin Integration */
+.mm-search-form-container,
+.mm-results-container {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Button States */
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-danger {
+  background: #dc3232;
+  border-color: #dc3232;
+  color: #fff;
+}
+
+.button-danger:hover:not(:disabled) {
+  background: #c92626;
+  border-color: #c92626;
+}
+
+/* Checkbox Styles */
+.mm-order-checkbox {
+  margin: 0;
+}
+
+#mm-select-all-checkbox {
+  margin: 0;
+}
+
+/* Success/Error Notice Styles */
+.notice {
+  margin: 15px 0;
+}
+
+.notice p {
+  margin: 0.5em 0;
+  padding: 2px;
+}
+
+.notice code {
+  background: #f0f0f1;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+/* Hover Effects */
+.mm-form-group input:hover,
+.mm-form-group select:hover {
+  border-color: #2271b1;
+}
+
+.mm-pagination-links a:hover {
+  transform: translateY(-1px);
+}
+
+/* Focus States */
+.mm-form-group input:focus,
+.mm-form-group select:focus {
+  outline: none;
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Animation */
+.mm-modal {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.mm-modal-content {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
